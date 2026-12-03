@@ -652,7 +652,7 @@ const G = [
   { id:53, yr:1989, title:"SimCity",                        plat:"PC",            genre:"City Building",  st:"nz", pub:false, sc:null },
   { id:54, yr:1989, title:"Ghouls 'n Ghosts",               plat:"MEGA DRIVE",    genre:"Plataforma",     st:"z",  pub:false, sc:null },
   { id:55, yr:1989, title:"River City Ransom",              plat:"NES",           genre:"Beat 'em Up",    st:"nz", pub:true,  sc:7.25, yt:'n747-V_tRBU', rk:23 },
-  { id:56, yr:1989, title:"Psycho Fox",                     plat:"MASTER SYSTEM", genre:"Plataforma",     st:"z",  pub:true,  sc:3.92, rk:41 },
+  { id:56, yr:1989, title:"Psycho Fox",                     plat:"MASTER SYSTEM", genre:"Plataforma",     st:"z",  pub:true,  sc:3.92, yt:'L-EUK9xY4qg', rk:41 },
   { id:57, yr:1989, title:"Teenage Mutant Ninja Turtles",   plat:"NES",           genre:"Ação",           st:"nz", pub:true,  sc:6.0,  yt:'XBYedo7Ew-w', rk:33 },
   { id:58, yr:1989, title:"Final Fight",                    plat:"ARCADE",        genre:"Beat 'em Up",    st:"z",  pub:false, sc:null },
   { id:59, yr:1989, title:"Batman",                         plat:"NES",           genre:"Plataforma",     st:"z",  pub:true,  sc:7.4,  yt:'JOf_pvrFTng', rk:19 },
